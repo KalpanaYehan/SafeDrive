@@ -1,0 +1,100 @@
+1.Introduction
+Road safety is a serious concern worldwide, and developing countries like Sri Lanka are
+especially affected due to high accident rates and delays in emergency response. Quick
+medical assistance after an accident is critical for saving lives, but in many cases, help does
+not reach on time. With the rapid growth of smartphone usage, mobile technology provides a
+practical way to detect accidents and alert emergency contacts immediately. This creates an
+opportunity to build a low-cost, user-friendly solution that can improve response times and
+reduce preventable fatalities.
+
+
+2.The Problem
+Road accidents are one of the biggest safety problems in Sri Lanka. Every year, many people
+are injured or lose their lives in accidents. A major reason for this is the delay in emergency
+response.
+When an accident happens, help does not always arrive quickly. This is because:
+●​ Accidents are not reported immediately.
+●​ Existing systems mostly depend on people to call and report the accident.
+●​ In serious accidents, the driver or passengers may not be able to use their phones to
+ask for help.
+As a result, injured people are left waiting for treatment, and some injuries become worse or
+even fatal because of the delay.
+There is a clear need for a low-cost and mobile-based system that can:
+1.​ Automatically detect accidents without needing manual reporting.
+2.​ Send the GPS location of the accident to emergency responders or selected family
+members.
+Such a system would help save lives by reducing response time and making sure help arrives
+at the right place quickly.
+
+
+3. Proposed Solution: SafeDrive Alert
+SafeDrive Alert is an Android mobile application designed to improve road safety by
+automatically detecting accidents and quickly alerting emergency contacts.
+
+3.1 How it works
+●​ The app uses the smartphone’s accelerometer and gyroscope sensors to detect sudden
+and unusual movement patterns that may indicate a vehicle accident.​
+●​ Once an accident is detected, the app starts a 10-second countdown. This gives the
+user a chance to cancel in case it was a false alarm (for example, sudden braking or
+dropping the phone).​
+●​ If the alert is not canceled, the app will:​
+1.​ Send the accident details (GPS location, date, and time) as an online
+notification to pre-registered emergency contacts.​
+■​ Emergency contacts must also have the SafeDrive Alert app installed
+on their smartphones to receive these notifications.​
+2.​ Open the phone dialer with the emergency contact number already entered.
+The user only needs to press the call button, making it easier to reach help
+quickly.​
+
+3.2 Key Features
+
+Sensor-driven: Uses accelerometer and gyroscope for accident detection.
+Location-aware: Shares GPS location to guide emergency help.
+Context-aware: Works only when driving to avoid false detections.
+Notification system: Sends accident alerts through an online service to emergency
+contacts who also use the app.
+Call support: Opens phone dialer with the emergency number ready.
+
+3.3 System Components
+
+1.​ Sensor Module​
+●​ Collects data from the smartphone’s accelerometer and gyroscope.
+●​ Detects sudden, unusual movement patterns.​
+2.​ Location Module​
+●​ Uses GPS to get the real-time location of the accident.​
+3.​ Accident Detection Engine​
+●​ Uses threshold-based rules to identify whether the detected motion is an
+accident or just normal driving movement.
+●​ Triggers a 10-second countdown with a cancel option.​
+4.​ Alert Module​
+●​ If the alert is not canceled, send an online notification (with accident details:
+GPS location + time) to pre-registered emergency contacts.
+●​ Emergency contacts must also have the SafeDrive Alert app installed to
+receive notifications.
+●​ Opens the phone dialer with the emergency number pre-entered (user just
+presses “Call”).​
+5.​ User Interface (UI)​
+●​ Allows users to:
+○​ Add/manage emergency contacts.
+○​ Configure detection sensitivity.
+○​ View accident history/logs.
+
+
+4. List of Deliverables
+The final project will deliver a fully functional Android Mobile Application with the
+following features:
+
+4.1. Core Features
+
+1.​ Real-time Sensor Monitoring: Continuous tracking of accelerometer and gyroscope
+data to detect unusual movements associated with accidents.
+2.​ Automatic Accident Detection: Intelligent detection of sudden impacts or abnormal
+motion patterns. A 10-second cancel timer will allow users to stop false alerts.
+3.​ GPS Location Capture: Automatic retrieval of the user’s GPS coordinates when an
+accident is detected.
+4.​ Notification System: Sends accident alerts (with a clickable Google Maps link to the
+location) to emergency contacts who also use the app.
+5.​ Call Support: Opens the phone dialer with a pre-configured emergency number (e.g.,
+119 or a guardian’s number) for quick calling.
+6.​ User Interface: Simple and user-friendly interface for configuring contacts,
+configuring detection sensitivity, enabling/disabling monitoring, and viewing status.
